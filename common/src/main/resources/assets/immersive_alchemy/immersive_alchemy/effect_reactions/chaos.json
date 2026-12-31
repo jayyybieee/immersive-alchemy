@@ -1,0 +1,44 @@
+{
+  "completion": {
+    "fireworks": {
+      "color": "#DE77C4",
+      "surface_count": 12,
+      "air_count": 6,
+      "size": 1.05
+    },
+    "sparkles": {
+      "color": "#85EBC8",
+      "surface_count": 8,
+      "air_count": 4,
+      "size": 0.85
+    },
+    "fizz": {
+      "color": "#F5B574",
+      "count": 22,
+      "size": 0.8
+    },
+    "duration": 1.4,
+    "air_height": 0.55
+  },
+  "ambient": {
+    "duration": 1.2,
+    "fireworks": {
+      "color": "#DE77C4",
+      "surface_count": 2,
+      "air_count": 1,
+      "size": 1.05
+    },
+    "sparkles": {
+      "color": "#85EBC8",
+      "surface_count": 2,
+      "air_count": 1,
+      "size": 0.85
+    },
+    "fizz": {
+      "color": "#F5B574",
+      "count": 4,
+      "size": 0.8
+    }
+  },
+  "ambient_interval": 65
+}

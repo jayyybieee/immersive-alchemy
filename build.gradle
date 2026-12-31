@@ -1,0 +1,7 @@
+plugins {
+    id 'base'
+    id 'net.neoforged.moddev' version '2.0.151' apply false
+}
+
+tasks.named('build') { dependsOn ':neoforge:build', ':fabric:build' }
+tasks.named('check') { dependsOn ':neoforge:check', ':fabric:check' }

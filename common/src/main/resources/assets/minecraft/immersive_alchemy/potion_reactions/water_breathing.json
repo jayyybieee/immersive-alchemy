@@ -1,0 +1,26 @@
+{
+  "completion": {
+    "fizz": {
+      "color": "#7CDCEB",
+      "count": 46,
+      "size": 1.24
+    },
+    "sparkles": {
+      "color": "#B7F0FF",
+      "surface_count": 6,
+      "air_count": 3,
+      "size": 0.65
+    },
+    "duration": 1.32,
+    "air_height": 0.35
+  },
+  "ambient": {
+    "fizz": {
+      "color": "#7BCDE1",
+      "count": 12,
+      "size": 1.05
+    },
+    "duration": 1.2
+  },
+  "ambient_interval": 48
+}

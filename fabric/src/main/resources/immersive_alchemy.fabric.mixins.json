@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.jayyybieee.immersivealchemy.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ArcanePowerMixin", "GrimoireStorageMixin", "LegacyIngredientMixin"],
+  "client": ["FabricGameRendererMixin", "FabricGuiMixin", "FabricHandRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

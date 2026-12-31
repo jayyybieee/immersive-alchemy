@@ -1,0 +1,14 @@
+{
+  "landing_style": "quench",
+  "fizz": {
+    "color": "#F8C36E",
+    "count": 4
+  },
+  "flames": {
+    "color": "#FF963D",
+    "count": 25,
+    "size": 0.94,
+    "height": 0.79
+  },
+  "duration": 1.02
+}

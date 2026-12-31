@@ -1,0 +1,16 @@
+{
+  "sparkles": {
+    "color": "#DCD0EE",
+    "surface_count": 7,
+    "air_count": 6,
+    "size": 0.65
+  },
+  "smoke": {
+    "color": "#DED5E5",
+    "surface_count": 3,
+    "size": 0.55
+  },
+  "duration": 1.25,
+  "air_height": 0.6,
+  "surface_spread": 0.5
+}

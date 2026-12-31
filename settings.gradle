@@ -1,0 +1,37 @@
+pluginManagement {
+    repositories {
+        maven {
+            url = 'https://maven.fabricmc.net/'
+            content {
+                includeGroup 'fabric-loom'
+                includeGroup 'net.fabricmc'
+                includeGroup 'net.fabricmc.unpick'
+            }
+        }
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'immersive-alchemy'
+include 'common', 'neoforge', 'fabric'
+
+// Use the sibling library checkout during development, or a published local artifact.
+if (file('../StyxLib/settings.gradle').exists()) {
+    includeBuild('../StyxLib') {
+        if (file('../StyxLib/neoforge/build.gradle').exists()) {
+            dependencySubstitution {
+                substitute module('io.github.jayyybieee.styxlib:styxlib') using project(':neoforge')
+                substitute module('io.github.jayyybieee.styxlib:styxlib-neoforge-1.21.1') using project(':neoforge')
+            }
+        }
+        if (file('../StyxLib/fabric/build.gradle').exists()) {
+            dependencySubstitution {
+                substitute module('io.github.jayyybieee.styxlib:styxlib-fabric-1.21.1') using project(':fabric')
+            }
+        }
+    }
+}

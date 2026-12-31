@@ -1,0 +1,32 @@
+{
+  "completion": {
+    "fizz": {
+      "color": "#9AE8E2",
+      "count": 30,
+      "size": 1.0
+    },
+    "fireworks": {
+      "color": "#76C5D3",
+      "surface_count": 10,
+      "air_count": 6,
+      "size": 0.72
+    },
+    "duration": 1.02,
+    "air_height": 0.43
+  },
+  "ambient": {
+    "fizz": {
+      "color": "#9AE8E2",
+      "count": 7,
+      "size": 0.9
+    },
+    "sparkles": {
+      "color": "#B4F5E7",
+      "surface_count": 2,
+      "air_count": 1,
+      "size": 0.6
+    },
+    "duration": 1.1
+  },
+  "ambient_interval": 58
+}

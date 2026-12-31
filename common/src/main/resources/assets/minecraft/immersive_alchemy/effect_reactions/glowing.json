@@ -1,0 +1,29 @@
+{
+  "completion": {
+    "sparkles": {
+      "color": "#FFF0B6",
+      "surface_count": 19,
+      "air_count": 14,
+      "size": 0.9
+    },
+    "fireworks": {
+      "color": "#F6DB78",
+      "surface_count": 7,
+      "air_count": 3,
+      "size": 0.7
+    },
+    "landing_style": "halo",
+    "duration": 1.15,
+    "air_height": 0.5
+  },
+  "ambient": {
+    "sparkles": {
+      "color": "#FFF0B6",
+      "surface_count": 5,
+      "air_count": 2,
+      "size": 0.68
+    },
+    "duration": 0.95
+  },
+  "ambient_interval": 58
+}
