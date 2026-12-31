@@ -1,0 +1,14 @@
+{
+  "ingredients": {
+    "#c:foods/berry": {"essences": [{"effect": "minecraft:night_vision", "points": 2}], "color": "#A84C62"},
+    "#c:foods/raw_fish": {"essences": [{"effect": "minecraft:water_breathing", "points": 2}], "color": "#6CAAC2"},
+    "#c:mushrooms": {"essences": [{"effect": "minecraft:nausea", "points": 2}], "color": "#A38469"},
+    "#c:feathers": {"essences": [{"effect": "minecraft:slow_falling", "points": 2}], "color": "#D4D7DD"},
+    "#c:crops/beetroot": {"essences": [{"effect": "minecraft:regeneration", "points": 1}], "color": "#9E3D58"},
+    "#c:crops/carrot": {"essences": [{"effect": "minecraft:night_vision", "points": 1}], "color": "#DB873F"},
+    "#c:crops/cocoa_bean": {"essences": [{"effect": "minecraft:speed", "points": 1}], "color": "#875231"},
+    "#c:crops/sugar_cane": {"essences": [{"effect": "minecraft:speed", "points": 1}], "color": "#A9BE6D"},
+    "#c:gems/quartz": {"essences": [{"effect": "minecraft:haste", "points": 1}], "color": "#E9DDD1"},
+    "#c:ingots/copper": {"essences": [{"effect": "minecraft:haste", "points": 1}], "color": "#CC784F"}
+  }
+}

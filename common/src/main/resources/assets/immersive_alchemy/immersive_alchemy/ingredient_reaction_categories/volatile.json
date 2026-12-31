@@ -1,0 +1,21 @@
+{
+  "fireworks": {
+    "color": "#DE77C4",
+    "surface_count": 18,
+    "air_count": 8,
+    "size": 1.05
+  },
+  "sparkles": {
+    "color": "#85EBC8",
+    "surface_count": 4,
+    "air_count": 8,
+    "size": 0.85
+  },
+  "fizz": {
+    "color": "#F5B574",
+    "count": 14,
+    "size": 0.8
+  },
+  "duration": 1.25,
+  "air_height": 0.55
+}

@@ -1,0 +1,13 @@
+{
+  "ingredients": {
+    "#immersive_alchemy:compat/regions_unexplored/salmonberry": {"essences": [{"effect": "minecraft:night_vision", "points": 2}], "color": "#A84C62"},
+    "#immersive_alchemy:compat/regions_unexplored/hanging_earlight_fruit": {"essences": [{"effect": "minecraft:glowing", "points": 2}], "color": "#78D9B8"},
+    "#immersive_alchemy:compat/biomeswevegone/baobab_fruit": {"essences": [{"effect": "minecraft:absorption", "points": 2}], "color": "#D1A667"},
+    "#immersive_alchemy:compat/biomeswevegone/green_apple": {"essences": [{"effect": "minecraft:regeneration", "points": 2}], "color": "#86B54B"},
+    "#immersive_alchemy:compat/biomeswevegone/soul_fruit": {"essences": [{"effect": "minecraft:darkness", "points": 2}], "color": "#5E83A2"},
+    "#immersive_alchemy:compat/biomeswevegone/yucca_fruit": {"essences": [{"effect": "minecraft:speed", "points": 2}], "color": "#A3B665"},
+    "#immersive_alchemy:compat/biomeswevegone/white_puffball_cap": {"essences": [{"effect": "minecraft:nausea", "points": 2}], "color": "#DDD3B7"},
+    "#immersive_alchemy:compat/biomesoplenty/glowflower": {"essences": [{"effect": "minecraft:glowing", "points": 2}], "color": "#6CDCEE"},
+    "#immersive_alchemy:compat/biomesoplenty/wilted_lily": {"essences": [{"effect": "minecraft:unluck", "points": 2}], "color": "#817767"}
+  }
+}

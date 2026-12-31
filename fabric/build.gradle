@@ -1,0 +1,51 @@
+plugins {
+    id 'fabric-loom' version '1.14.10'
+}
+
+version = mod_version
+group = mod_group_id
+base.archivesName = "${mod_id}-fabric-${minecraft_version}"
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories { mavenLocal() }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+    modImplementation "io.github.jayyybieee.styxlib:styxlib-fabric-${minecraft_version}:${styxlib_fabric_version}"
+}
+
+def commonSources = project(':common').layout.projectDirectory
+sourceSets.main.java.srcDir commonSources.dir('src/main/java')
+sourceSets.main.resources.srcDir commonSources.dir('src/main/resources')
+sourceSets.main.resources.exclude '**/*.bbmodel'
+
+def metadata = [
+    version: mod_version,
+    mod_license: mod_license,
+    minecraft_version: minecraft_version,
+    fabric_loader_version: fabric_loader_version,
+    fabric_api_version: fabric_api_version,
+    styxlib_version: styxlib_fabric_version
+]
+tasks.named('processResources', ProcessResources) {
+    from(rootProject.files('LICENSE', 'TEMPLATE_LICENSE.txt')) { into 'META-INF/licenses' }
+    inputs.properties metadata
+    filesMatching('fabric.mod.json') { expand metadata }
+}
+
+sourceSets {
+    checks {
+        java.srcDir commonSources.dir('src/checks/java')
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+tasks.register('verifyGrip', JavaExec) {
+    dependsOn checksClasses
+    classpath = sourceSets.checks.runtimeClasspath
+    mainClass = 'io.github.jayyybieee.immersivealchemy.client.GripChecks'
+}
+tasks.named('check') { dependsOn verifyGrip }

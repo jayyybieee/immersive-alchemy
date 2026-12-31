@@ -1,0 +1,32 @@
+{
+  "completion": {
+    "sparkles": {
+      "color": "#D9C5A8",
+      "surface_count": 14,
+      "air_count": 4,
+      "size": 0.7
+    },
+    "fizz": {
+      "color": "#A18B75",
+      "count": 12,
+      "size": 0.9
+    },
+    "duration": 1.15,
+    "air_height": 0.35
+  },
+  "ambient": {
+    "duration": 1.2,
+    "sparkles": {
+      "color": "#D9C5A8",
+      "surface_count": 3,
+      "air_count": 1,
+      "size": 0.7
+    },
+    "fizz": {
+      "color": "#A18B75",
+      "count": 2,
+      "size": 0.9
+    }
+  },
+  "ambient_interval": 65
+}

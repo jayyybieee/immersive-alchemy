@@ -1,0 +1,32 @@
+{
+  "completion": {
+    "smoke": {
+      "color": "#68774A",
+      "surface_count": 13,
+      "air_count": 2,
+      "size": 0.8
+    },
+    "fizz": {
+      "color": "#9EAA58",
+      "count": 23,
+      "size": 0.83
+    },
+    "duration": 1.2,
+    "air_height": 0.36
+  },
+  "ambient": {
+    "smoke": {
+      "color": "#68774A",
+      "surface_count": 2,
+      "air_count": 0,
+      "size": 0.6
+    },
+    "fizz": {
+      "color": "#9EAA58",
+      "count": 5,
+      "size": 0.75
+    },
+    "duration": 1.05
+  },
+  "ambient_interval": 61
+}

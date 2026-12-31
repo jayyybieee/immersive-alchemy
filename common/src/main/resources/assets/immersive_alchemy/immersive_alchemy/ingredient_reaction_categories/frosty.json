@@ -1,0 +1,21 @@
+{
+  "landing_style": "frost",
+  "smoke": {
+    "color": "#B9DEEA",
+    "surface_count": 6,
+    "size": 0.78
+  },
+  "sparkles": {
+    "color": "#DCF7FF",
+    "surface_count": 19,
+    "air_count": 12,
+    "size": 1.05
+  },
+  "fizz": {
+    "color": "#9EDFF5",
+    "count": 11,
+    "size": 0.58
+  },
+  "duration": 1.25,
+  "surface_spread": 0.92
+}

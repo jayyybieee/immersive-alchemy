@@ -1,0 +1,28 @@
+{
+  "completion": {
+    "smoke": {
+      "color": "#A49991",
+      "surface_count": 15,
+      "air_count": 4,
+      "size": 0.9
+    },
+    "sparkles": {
+      "color": "#D1C5B8",
+      "surface_count": 5,
+      "air_count": 1,
+      "size": 0.55
+    },
+    "duration": 1.45,
+    "air_height": 0.34
+  },
+  "ambient": {
+    "smoke": {
+      "color": "#A49991",
+      "surface_count": 3,
+      "air_count": 1,
+      "size": 0.6
+    },
+    "duration": 1.15
+  },
+  "ambient_interval": 70
+}

@@ -1,0 +1,27 @@
+{
+  "completion": {
+    "flames": {
+      "color": "#FFB74D",
+      "count": 21,
+      "size": 1,
+      "height": 0.68
+    },
+    "fizz": {
+      "color": "#FFCA70",
+      "count": 9,
+      "size": 0.85
+    },
+    "duration": 1.12
+  },
+  "ambient": {
+    "flames": {
+      "color": "#F3A440",
+      "count": 3,
+      "size": 0.75,
+      "height": 0.22
+    },
+    "duration": 0.84,
+    "surface_spread": 0.7
+  },
+  "ambient_interval": 56
+}

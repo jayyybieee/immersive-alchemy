@@ -1,0 +1,14 @@
+{
+  "smoke": {
+    "color": "#AF8C86",
+    "surface_count": 9,
+    "size": 0.75
+  },
+  "fizz": {
+    "color": "#D7BAA6",
+    "count": 6,
+    "size": 0.8
+  },
+  "duration": 1.12,
+  "surface_spread": 0.55
+}

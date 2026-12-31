@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:cocoa_beans",
+    {
+      "id": "#forge:crops/cocoa_beans",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "completion": {
+    "fireworks": {
+      "color": "#57BFF8",
+      "surface_count": 30,
+      "air_count": 14,
+      "size": 1.1
+    },
+    "smoke": {
+      "color": "#D5F6FF",
+      "surface_count": 7,
+      "air_count": 0,
+      "size": 0.65
+    },
+    "duration": 0.76,
+    "air_height": 0.46
+  },
+  "ambient": {
+    "fireworks": {
+      "color": "#57BFF8",
+      "surface_count": 8,
+      "air_count": 0,
+      "size": 0.88
+    },
+    "duration": 0.68
+  },
+  "ambient_interval": 40
+}
